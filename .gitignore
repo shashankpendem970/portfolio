@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Environment and secret files
+.env
+.env.*
+*.pem
+*.key
+
+# Build outputs
+dist/
+build/
+
+# macOS metadata
+.DS_Store
+
+# Log files
+*.log
+logs/
