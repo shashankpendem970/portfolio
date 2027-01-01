@@ -1,140 +1,509 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Pendem Shashank | Full-stack developer</title>
-<style>
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:30px}body{margin:0;font:16px Arial,Helvetica,sans-serif;color:#111a32;--blue:#2459f6;--line:#dfe5ef}a{color:inherit;text-decoration:none}button{cursor:pointer;font:inherit;color:inherit}header,nav,.row,footer{display:flex;align-items:center;justify-content:space-between}header,main,footer{width:min(1130px,88%);margin:auto}header{height:88px;border-bottom:1px solid var(--line)}.brand{font-size:30px;font-weight:900;letter-spacing:-2px}b,.accent,nav a:hover,footer a:hover{color:var(--blue)}nav{gap:36px;font-weight:500;font-size:15px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:1px solid #cdd5e2;border-radius:9px;padding:15px 22px;font-size:15px;font-weight:600;background:white}.btn:hover{background:#edf3ff}.primary{background:var(--blue);color:white;border-color:var(--blue);box-shadow:0 5px 14px #2459f61f}.primary:hover{background:#153cd2;color:white}nav .btn{padding:11px 18px;color:white;background:#111a32;border:none}nav .btn:hover{background:var(--blue);color:white}
-.hero{display:grid;grid-template-columns:54% 46%;align-items:center;padding:36px 0 45px;min-height:560px}.art{width:108%;margin-left:-4%}.status{display:flex;align-items:center;gap:11px;font-size:14px;color:#354560}.status:before{content:'';width:8px;height:8px;background:#13ae74;box-shadow:0 0 0 5px #e0f8ed;border-radius:100%;margin-left:5px}h1{font-size:clamp(48px,5.7vw,78px);letter-spacing:-.068em;margin:24px 0 12px;line-height:1.08}.role{font-size:clamp(27px,3vw,42px);font-weight:600;letter-spacing:-.05em}p{color:#526079;line-height:1.65;margin:18px 0 28px}.hero p{max-width:485px;font-size:18px}.actions{display:flex;gap:14px}.btn svg{width:18px;height:18px}section+section,footer{border-top:1px solid var(--line);padding:54px 0 70px}h2{font-size:clamp(32px,3.2vw,44px);letter-spacing:-.055em;margin:0 0 30px}h3{letter-spacing:-.035em;font-size:23px;margin:20px 0 0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.project{text-align:left;background:none;padding:0;border:none;display:flex;flex-direction:column}.project:hover h3{color:var(--blue)}.project:hover .mock{transform:translateY(-5px)}.project p{margin:10px 0 16px}.cover{display:grid;place-items:center;width:100%;aspect-ratio:1.5;border-radius:15px;overflow:hidden;background:linear-gradient(140deg,#d3e3ff,#98baff);container-type:inline-size}.mock{transition:.25s;width:82%;border-radius:2cqw;background:white;box-shadow:0 4cqw 9cqw #17275c36;padding:4cqw;font-size:3cqw;line-height:1.6}.mock strong{font-size:4cqw;letter-spacing:-.04em}.mock small{font-size:2.4cqw}.banner{margin:3cqw 0 0;padding:4cqw;background:#edf3ff;color:#183c9e;border-radius:1cqw;font-size:5cqw;letter-spacing:-.04em;font-weight:bold;line-height:1.15}.tags{margin-top:auto;font:14px monospace;color:#2454cc}.purple{background:linear-gradient(135deg,#e1dcff,#b5a3f5)}.mint{background:linear-gradient(135deg,#d5f8f1,#80d7c3)}.purple .mock{background:#211c40;color:white}.mock hr{border:0;border-top:1px solid #8883;margin:3cqw 0}.split{display:grid;grid-template-columns:1fr 1fr;gap:60px}.split p{margin:0 0 16px}.split h3{margin:0 0 8px;font-size:18px}footer{padding:30px 0;color:#526079;font-size:14px}dialog{border:none;padding:34px;border-radius:18px;width:min(510px,90%);color:inherit}dialog::backdrop{background:#0e163987}dialog button{float:right;border:none;background:#eff3fa;border-radius:50%;width:34px;height:34px;font-size:24px}dialog h2{font-size:30px;margin:32px 0 16px}
-@media(max-width:850px){.cards{gap:16px}.hero{min-height:460px}.hero p{font-size:16px}.btn{padding:13px 14px}.art{width:104%}nav{gap:20px}}
-@media(max-width:700px){header{height:72px}nav{gap:15px;font-size:14px}nav .btn{padding:9px 12px;font-size:14px}.hero,.cards,.split{grid-template-columns:1fr}.hero{padding:52px 0 12px}h1{font-size:10.5vw}.art{margin:16px auto 0;width:95%;max-width:410px}.actions{gap:9px}.btn{font-size:14px}.cards,.split{gap:36px}section+section{padding:36px 0 44px}.brand{font-size:25px}.hero p{margin:16px 0 22px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.mock{transition:none}}
-.profiles{flex-wrap:wrap;gap:10px;margin-top:14px}.profiles .btn{padding:11px 14px}
-</style><style>
-body{color:#111;--blue:#111;--line:#ddd}
-header{width:min(90%,1440px);height:auto;margin:24px auto 0;border:none;display:grid;grid-template-columns:1fr auto 1fr}
-.brand,nav,.social,.btn{border:1.8px solid #111;border-radius:50px;padding:13px 24px;font-size:16px;letter-spacing:-.02em}
-.brand{justify-self:start}nav{gap:32px;color:#505050;padding:15px 30px}.social{justify-self:end;display:flex;align-items:center;gap:14px;padding:4px 5px 4px 18px;font-size:14px}.social a:last-child,.brand:hover,.btn:hover{background:#111;color:white}.social a:last-child{border-radius:30px;padding:9px 16px}nav a:hover,.social a:hover,footer a:hover{text-decoration:underline;text-underline-offset:4px}
-.hero{display:block;text-align:center;padding:0;min-height:0;margin-top:clamp(42px,4vw,80px)}h1{font-size:clamp(44px,5.75vw,91px);line-height:1;letter-spacing:-.065em;margin:0 0 21px;font-weight:750}em{color:#777}.role{font-size:clamp(16px,1.48vw,23px);letter-spacing:-.02em;color:#555;line-height:1.5;font-weight:500;text-wrap:balance}
-.stage{position:relative;margin:34px auto 42px;width:min(100%,1030px);font:15px monospace;color:#555}
-.portrait{width:53%;display:block;margin:auto}
-.note{position:absolute}.code{top:18%;left:4%}.tech{top:18%;right:6%}.stack{top:74%;right:5%}.cmd{top:74%;left:7%}.sign{top:42%;left:4%;font:italic bold clamp(19px,2vw,29px) Georgia,serif;letter-spacing:-.06em;transform:rotate(-9deg);color:#111}.sign svg{display:block;width:92px;margin:2px auto 0;transform:rotate(10deg)}.hello{right:3%;top:44%;color:#111;background:white;border:2px solid;border-radius:35px 35px 35px 0;font:bold 17px Arial;box-shadow:0 4px #111;padding:12px 18px;transform:rotate(-4deg)}.hello:hover{transform:none}
-.rail{position:fixed;top:43%;right:2%;display:grid;justify-items:center;z-index:2}.rail:before{content:'';position:absolute;width:1px;background:#bbb;top:19px;bottom:19px;z-index:-1}.rail a{display:grid;place-items:center;width:34px;height:39px}.rail a:after{content:'';height:8px;width:8px;border-radius:50%;border:1px solid #999;background:white}.rail a.active:after,.rail a:hover:after{background:#111;box-shadow:0 0 0 4px #ddd;border-color:#111}
-p,.tags{color:#555}.cover{filter:grayscale(1)}.project:hover .cover,.project:focus-visible .cover{filter:none}.project:hover h3{text-decoration:underline}#process h3{font-size:30px;margin:0}#process p{margin:10px 0 0}.primary{box-shadow:none}.primary:hover{background:#444}.profiles .btn{border-width:1px}
-@media(max-width:990px){header{grid-template-columns:auto auto;gap:18px}nav{grid-row:2;grid-column:1/-1;justify-self:center}.stage{font-size:12px}.hello{right:0;font-size:14px}.sign{left:0}.tech,.stack{right:0}.code,.cmd{left:0}}
-@media(max-width:700px){nav{width:100%;padding:12px 15px;font-size:14px;gap:6px}.brand{font-size:14px;padding:10px 14px}.social{font-size:13px;padding:3px 3px 3px 12px;gap:8px}.social a:last-child{padding:7px 10px}header{gap:12px;margin-top:16px}.rail,.tech,.cmd,.stack,.code{display:none}h1{font-size:9.3vw;line-height:1.04}h1 br{display:none}.portrait{width:90%}.stage{margin:45px auto 28px}.hello{top:0;font-size:12px;padding:8px 11px}.sign{top:-4%;font-size:16px}.sign svg{width:52px}.role{font-size:15px}#process .cards{gap:24px}}
-@media(max-width:700px){.stage{margin-top:62px}.sign{top:-14%}.hello{top:-12%}}html{scroll-padding-top:92px}header{position:sticky;top:0;z-index:5;background:white;margin:0 auto;padding:17px 0;box-shadow:0 0 0 100vmax white;clip-path:inset(0 -100vmax);display:flex;gap:12px;justify-content:space-between}
-.brand,nav a.current,.social button{background:#111;color:#fff}nav{padding:6px;gap:2px}nav a{border-radius:30px;padding:9px 14px;font-size:15px}nav a.current:hover{color:white}.social button{border:none;border-radius:30px;padding:9px 15px}
-#freelance{display:grid;grid-template-columns:40fr 57fr;gap:4%;background:#fafafa;box-shadow:0 0 0 100vmax #fafafa;clip-path:inset(0 -100vmax);padding:76px 0 100px}
-.mono{font:14px/1.5 monospace;color:#555}#freelance h2{font-size:clamp(30px,2.65vw,40px);margin:16px 0;line-height:1.08}
-.direct,form{background:white;border:1px solid #ddd;border-radius:16px;padding:clamp(20px,2.5vw,36px);min-width:0}
-.direct{padding:24px}.direct a{display:block;margin:8px 0 20px;font-weight:bold;overflow-wrap:anywhere}.direct a:hover{text-decoration:underline}
-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 18px}
-label{font-weight:600;font-size:14px;min-width:0}input,select,textarea{display:block;width:100%;min-width:0;border:1px solid #d3d3d3;color:#111;border-radius:12px;background:white;font:400 16px/1.45 Arial;padding:13px 14px;margin-top:9px}
-select{appearance:none;padding-right:34px;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 6l5 5 5-5' stroke='%23111' stroke-width='1.5' fill='none'/%3E%3C/svg%3E") right 12px center/14px no-repeat}
-textarea{min-height:150px;resize:vertical}textarea[hidden]{display:none}.wide{grid-column:1/-1}#notice{margin:12px 0 0;font-size:14px}.actions{flex-wrap:wrap}
-#contact{text-align:center;padding:clamp(72px,8vw,130px) 0}#contact h2{font-size:clamp(36px,4vw,64px);margin:0}#contact p{max-width:530px;margin:18px auto 32px;font-size:18px}
-footer{display:block;padding:46px 0 32px}footer strong{color:#111;font-size:17px}footer p{margin:10px 0 0}footer .row,.bottom div{flex-wrap:wrap;gap:18px}.bottom{border-top:1px solid #ddd;margin-top:40px;padding-top:28px}.bottom div{display:flex;color:#111}time{font-family:monospace}
-@media(max-width:1100px){header{flex-wrap:wrap}nav{order:3;width:100%;justify-content:center;gap:3vw}html{scroll-padding-top:150px}#freelance{grid-template-columns:36fr 60fr}.direct{padding:16px}form{padding:20px}}
-@media(max-width:850px){#freelance{grid-template-columns:100%;gap:24px;padding:44px 0}.direct a{display:inline-block;margin:8px 15px 8px 0}.direct .btn{padding:9px 15px}}
-@media(max-width:600px){header{width:94%;padding:10px 0;gap:10px}.social{padding:2px 3px 2px 8px;font-size:12px;gap:4px}.social button{padding:7px 9px}.brand{padding:9px 10px;font-size:13px}nav{padding:4px;justify-content:space-between;gap:0}nav a{padding:8px 5px;font-size:13px}form{grid-template-columns:100%;gap:18px;padding:16px}html{scroll-padding-top:120px}.actions{gap:8px}.btn{padding:12px;font-size:14px}.rail{display:none}}
-@media(max-width:390px){.social a{font-size:0}.social a:after{content:'Email';font-size:13px}.social{gap:10px}nav a{padding:8px 4px;font-size:12px}}
-</style><link rel="stylesheet" href="glass.css"></head><body class="glass" id="home">
-<header><a class="brand" href="#home">Shashank</a><nav><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#process">Process</a><a href="#freelance">Freelance</a><a href="#contact">Contact</a></nav><button class="theme" aria-label="Switch between Glass and Mono" title="Switch theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></svg><span>Glass</span></button></header>
-<div class="rail"><a href="#home" aria-label="Home"></a><a href="#projects" aria-label="Projects"></a><a href="#process" aria-label="Process"></a><a href="#skills" aria-label="Skills"></a><a href="#freelance" aria-label="Freelance"></a><a href="#contact" aria-label="Contact"></a></div>
-<main><section class="hero"><h1>I design, build, and <em>optimize</em> <br>systems.</h1>
-<div class="role">Computer Science (AI &amp; ML) Student · Full-Stack Developer · Problem Solver · Builder</div>
-<div class="stage">
-<div class="portrait-frame"><div class="portrait-clip"><svg class="portrait" viewBox="0 0 820 655" preserveAspectRatio="xMidYMax meet" role="img" aria-label="Portrait of Pendem Shashank">
-<defs>
-<clipPath id="cutout"><path d="M25 812 Q54 769 89 752 Q161 708 216 693 L291 655 Q305 651 314 630 L331 603 Q337 589 362 589 L364 563 367 524 Q346 527 329 494 Q314 468 320 441 Q325 416 338 419 L322 365 Q317 348 325 318 L328 289 345 285 Q352 263 386 241 L414 220 464 193 Q486 183 508 205 L556 209 597 217 621 239 646 251 660 274 Q685 296 669 315 L681 347 Q692 381 664 386 Q645 395 634 446 Q651 476 635 502 Q625 542 610 539 L591 579 564 616 555 668 573 705 653 748 Q685 768 706 812Z"/></clipPath>
-</defs>
-<circle cx="410" cy="339" r="309" fill="#fafafa" stroke="#ddd" stroke-width="1.6"/>
-<g transform="translate(-35 -157)" clip-path="url(#cutout)"><image href="shashank.webp" width="893" height="812" style="filter:grayscale(1) contrast(1.22) brightness(1.16)"/></g>
-</svg></div></div>
-<span class="note code">&gt; npm run build</span><span class="note tech">React · Node.js</span>
-<span class="note sign">Pendem Shashank<svg viewBox="0 0 100 34" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 1Q25 34 94 23M83 14l12 9-11 9"/></svg></span>
-<a class="note hello" href="#about">Hi, I’m Shashank!</a>
-<span class="note cmd">$ git push</span><span class="note stack">Java · PostgreSQL</span>
-</div></section>
-<section id="projects"><h2>Selected projects<b>.</b></h2><div class="cards">
-<button class="project"><span class="cover"><span class="mock"><span class="row"><strong>📘 Maa Tarini</strong><small>Shop　 Printing　 Cart</small></span><span class="banner row">Prints &amp;<br>stationery <span style="font-size:14cqw">📚</span></span><br><small>Notebooks　　 Pens　　 Printing &amp; Binding</small></span></span><h3>Maa Tarini</h3><p>A stationery storefront with print ordering and inventory management.</p><span class="tags">React · TypeScript · PostgreSQL</span></button>
-<button class="project"><span class="cover purple"><span class="mock"><span class="row"><strong>◈ TrustBridge</strong><small>Admin console</small></span><hr><small>Organization access</small><span class="row">CMRIT <span style="color:#79ebbd">✓ Verified</span></span><hr><span class="row">BELTrust <span style="color:#79ebbd">✓ Verified</span></span></span></span><h3>TrustBridge</h3><p>A blockchain prototype for managing identity and access across organizations.</p><span class="tags">Solidity · Node.js · Prisma</span></button>
-<button class="project"><span class="cover mint"><span class="mock"><span class="row"><strong style="color:#007560">◎ Jana Sankalp</strong><small>My reports</small></span><hr><span class="row"><span style="font-size:11cqw">🚧</span><span>Road damage<br><small>Hyderabad, Telangana</small></span><small style="color:#007560">In review</small></span><hr><small>● Reported　　　 ○ Assigned　　　 ○ Resolved</small></span></span><h3>Jana Sankalp</h3><p>A civic reporting project that connects residents and NGOs through local issue reports.</p><span class="tags">React · Express · Cloudinary</span></button>
-</div></section>
-<section id="process"><h2>My process.</h2><div class="cards"><div><h3>Design</h3><p>Architecture and user experience.</p></div><div><h3>Build</h3><p>Frontend, backend, and databases.</p></div><div><h3>Optimize</h3><p>Performance, efficiency, and scalability.</p></div></div></section>
-<section id="about" class="split"><div><h2>About me<b>.</b></h2><p>I’m a third-year B.Tech student at CMR Institute of Technology, Hyderabad, specializing in AI and machine learning. I’m from Warangal, Telangana.</p><p>I enjoy working on both sides of a web app. For Maa Tarini, that meant thinking through how customers place orders and how the shop keeps track of stock.</p></div><div id="skills"><h2>Skills.</h2><h3>Languages</h3><p>Java, TypeScript, JavaScript, Python</p><h3>Web development</h3><p>React, Node.js, Express, PostgreSQL, Prisma, MongoDB</p><h3>Currently learning</h3><p>AWS cloud fundamentals and Docker</p><h3>Find me online</h3><div class="actions profiles"><a class="btn" href="https://www.linkedin.com/in/shashankpendem970/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="btn" href="https://github.com/shashankpendem970?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub</a><a class="btn" href="https://leetcode.com/u/_shashank_970/" target="_blank" rel="noopener noreferrer">LeetCode</a></div></div></section><section id="freelance">
-<div class="intro"><div class="mono">Project enquiry · <span id="chosen">Website development</span></div>
-<h2>Tell me about what you want to build.</h2>
-<p>Who will use it? What should they be able to do? Share your goals, timeline and budget so we can decide what to build first.</p>
-<div class="direct"><div class="mono">Direct contact</div><a href="mailto:shashankpendem@gmail.com">shashankpendem@gmail.com</a><a style="display:block;margin:0 0 18px" href="tel:+919014482751">+91 90144 82751</a><button class="btn" type="button" data-copy>Copy email</button></div></div>
-<form id="brief">
-<label>Client name<input name="client" placeholder="Your full name" autocomplete="name" maxlength="90" required pattern=".*\S.*"></label>
-<label>Email address<input type="email" name="email" autocomplete="email" placeholder="client@company.com" maxlength="180" required></label>
-<label>Project type<select name="kind"><option>Website development</option><option>Full-stack application</option><option>Online store</option><option>Backend and APIs</option><option>AI integration</option><option>Other</option></select></label>
-<label>Budget range<select name="budget"><option>Open to discussion</option><option>Under ₹10,000</option><option>₹10,000 – ₹25,000</option><option>₹25,000 – ₹50,000</option><option>Above ₹50,000</option></select></label>
-<label class="wide">Project description<textarea name="details" required maxlength="1200" placeholder="Describe your idea, key features and preferred launch date."></textarea></label>
-<div class="wide"><div class="actions"><button class="btn primary" type="submit">Open email draft</button><button type="submit" value="copy" class="btn">Copy enquiry</button></div><p id="notice" role="status">Review and send the enquiry in your email app.</p><textarea aria-label="Enquiry to copy" readonly hidden id="manual"></textarea></div>
-</form></section>
-<section id="contact"><h2>Let’s turn your idea into reality.</h2><p>Have a question about a project or an internship opportunity? Get in touch by email.</p><a class="btn primary" href="mailto:shashankpendem@gmail.com">Start a conversation</a></section></main>
-<footer><div class="row"><div><strong>Pendem Shashank</strong><p>Hyderabad, India · <time id="clock"></time> IST</p></div><a class="btn" href="#home">Back to top</a></div>
-<div class="row bottom"><span>© Pendem Shashank</span><div><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#freelance">Freelance</a><a href="#contact">Contact</a></div></div></footer>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pendem Shashank | Full-stack developer</title>
+  <meta name="description" content="Pendem Shashank — Computer Science (AI & ML) student and full-stack software developer designing, building, and optimizing systems.">
+  <meta name="theme-color" content="#DCEEFF">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('portfolio-theme');
+        var theme = t === 'shyra-phoenix' || t === 'aurora-glass' ? t : 'aurora-glass';
+        document.documentElement.setAttribute('data-theme', theme);
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta && theme === 'shyra-phoenix') meta.setAttribute('content', '#050505');
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'aurora-glass');
+      }
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="waves.webp">
+  <link rel="preload" as="image" href="shashank.webp">
+  <link rel="stylesheet" href="glass.css">
+  <link rel="stylesheet" href="components/leetcode-dashboard.css">
+  <link rel="stylesheet" href="components/theme-switcher.css">
+  <link rel="stylesheet" href="themes/shyra-phoenix.css">
+</head>
+<body id="home">
+  <!-- Flowing 3D Liquid Glass wave backdrop + real-time WebGL caustic sheen -->
+  <div class="liquid-scene" aria-hidden="true">
+    <div class="liquid-waves-layer" id="liquid-waves"></div>
+    <canvas id="liquid-caustics" class="liquid-caustics-canvas"></canvas>
+  </div>
 
-<dialog aria-labelledby="name"><button aria-label="Close" onclick="this.parentElement.close()">×</button><h2 id="name"></h2><div class="tags"></div><p></p><a class="btn primary" href="https://maa-tarini-stationery.pages.dev/">Visit storefront</a></dialog>
-<script>
-const theme=document.querySelector('.theme');
-function setGlass(enabled){
- document.body.classList.toggle('glass',enabled);
- theme.querySelector('span').textContent=enabled?'Glass':'Mono';
- theme.setAttribute('aria-pressed',String(enabled));
-}
-try{setGlass(localStorage.getItem('portfolio-theme')!=='mono')}catch{setGlass(true)}
-theme.onclick=()=>{
- const enabled=!document.body.classList.contains('glass');
- setGlass(enabled);
- try{localStorage.setItem('portfolio-theme',enabled?'glass':'mono')}catch{}
- track();
-};
-const address='shashankpendem@gmail.com';
-const brief=document.querySelector('#brief'),notice=document.querySelector('#notice'),manual=document.querySelector('#manual');
-const clock=document.querySelector('#clock');
-function updateTime(){clock.textContent=new Intl.DateTimeFormat('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:'Asia/Kolkata'}).format(new Date())}
-updateTime();setInterval(updateTime,15000);
-document.querySelectorAll('[data-copy]').forEach(button=>{const original=button.textContent;button.onclick=async()=>{
-try{await navigator.clipboard.writeText(address);button.textContent='Copied';setTimeout(()=>button.textContent=original,1800)}
-catch{window.prompt('Copy email address',address)}
-}});
-brief.elements.kind.onchange=e=>document.querySelector('#chosen').textContent=e.target.value;
-brief.oninput=()=>{manual.hidden=true;notice.textContent='Review and send the enquiry in your email app.';brief.elements.details.setCustomValidity('')};
-brief.onsubmit=async event=>{
-event.preventDefault();
-const {client,email,kind,budget,details}=Object.fromEntries(new FormData(brief));
-if(!details.trim()){brief.elements.details.setCustomValidity('Describe your project.');brief.reportValidity();return}
-const subject='Project enquiry — '+kind;
-const body=['Hi Shashank,','',details.trim(),'','Project type: '+kind,'Budget: '+budget,'','From: '+client.trim(),'Email: '+email].join('\r\n');
-if(event.submitter?.value==='copy'){
-try{await navigator.clipboard.writeText(subject+'\n\n'+body);notice.textContent='Enquiry copied. Paste it into an email to '+address+'.'}
-catch{manual.hidden=false;manual.value=subject+'\n\n'+body;manual.select();notice.textContent='Copy the text below and email it to '+address+'.'}
-}else{
-notice.textContent='Send the draft in your email app. If it didn’t open, use Copy enquiry.';
-location.href='mailto:'+address+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body)
-}
-};
+  <!-- Sticky Floating Liquid Glass Navigation Bar -->
+  <header class="site-header" id="site-header">
+    <div class="nav-shell glass-surface" data-glass-reactive>
+      <a class="brand-monogram" href="#home" aria-label="Pendem Shashank — Home">
+        <svg viewBox="0 0 64 48" width="56" height="42" fill="none" aria-hidden="true">
+          <path d="M12.5 41L19.8 7.5H33.2C40.1 7.5 44.3 11.1 43.1 17.5C42 23.6 36.8 27.3 29.8 27.3H22.2L19.3 41H12.5ZM23.6 21.6H29.6C33.1 21.6 35.6 19.9 36.2 17.2C36.8 14.5 35.1 13.1 31.6 13.1H25.5L23.6 21.6Z" fill="currentColor"/>
+          <path d="M35.8 41.8C29.4 41.8 25.3 38.6 25.8 33.4H32.5C32.4 35.6 34.1 36.8 37.3 36.8C40.5 36.8 42.6 35.5 43 33.5C43.3 31.9 42.2 30.8 38.9 29.9L35.4 28.9C30.4 27.5 28 24.9 28.8 20.6C29.8 15.1 34.9 11.8 41.5 11.8C47.7 11.8 51.5 15 51 20H44.5C44.6 18 43.2 16.8 40.4 16.8C37.6 16.8 35.7 18.1 35.3 19.9C35 21.4 36.1 22.3 39.2 23.2L42.8 24.2C48.1 25.6 50.6 28.4 49.7 32.9C48.6 38.6 43.4 41.8 35.8 41.8Z" fill="currentColor"/>
+        </svg>
+      </a>
 
-const stops=[...document.querySelectorAll('.rail a')];
-function track(){document.body.classList.toggle("scrolled",scrollY>32);
-let pos=0;
-stops.forEach((a,i)=>{if(document.querySelector(a.hash).getBoundingClientRect().top<=innerHeight*.38)pos=i});
-if(innerHeight+scrollY>=document.documentElement.scrollHeight-2)pos=stops.length-1;
-document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('current',a.hash===stops[pos].hash));stops.forEach((a,i)=>a.classList.toggle('active',i===pos));
-}
-addEventListener('scroll',track,{passive:true});track();
+      <nav class="nav-links" aria-label="Primary navigation">
+        <span class="nav-active-pill" aria-hidden="true"></span>
+        <a href="#home" class="nav-link current" data-section="home">Home</a>
+        <a href="#about" class="nav-link" data-section="about">About</a>
+        <a href="#skills" class="nav-link" data-section="skills">Skills</a>
+        <a href="#problem-solving" class="nav-link" data-section="problem-solving">Problem Solving</a>
+        <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+      </nav>
 
-const modal=document.querySelector('dialog'),notes=[
-'I built a storefront where customers can browse stationery and request printing and binding. The shop has separate tools for managing products and stock. A Node.js and Express API handles the data through Prisma, with PostgreSQL for storage.',
-'How can one organization check a user’s access when another organization manages their identity? I explored that question with a React dashboard, PostgreSQL for organization records, and Solidity contracts tested locally with Hardhat.',
-'A resident can describe a problem more clearly with a photograph and a location. I designed a reporting flow around those two inputs, with a unique ID to follow each issue and a path for NGOs to escalate unresolved reports to local authorities.'];
-document.querySelectorAll('.project').forEach((card,i)=>{
-card.firstElementChild.setAttribute('aria-hidden','true');
-card.onclick=()=>{
-for(const [a,b] of [['h2','h3'],['.tags','.tags']])modal.querySelector(a).textContent=card.querySelector(b).textContent;
-modal.querySelector('p').textContent=notes[i];modal.querySelector('a').style.display=i?'none':'inline-flex';modal.showModal()
-}});
-modal.onclick=e=>{if(e.target===modal&& !modal.matches(':hover'))modal.close()};
-</script></body></html>
+      <div class="nav-actions">
+        <theme-switcher></theme-switcher>
+        <a class="nav-cta magnetic" href="#freelance">
+          <span>Let’s Talk</span>
+          <svg class="arrow-icon" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4.5 11.5L11.5 4.5M5.5 4.5H11.5V10.5"/>
+          </svg>
+        </a>
+        <button class="nav-menu-toggle glass-surface" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path class="bar-top" d="M4 7h16"/>
+            <path class="bar-mid" d="M4 12h16"/>
+            <path class="bar-bot" d="M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav id="mobile-nav" class="mobile-nav glass-surface" aria-label="Mobile navigation" hidden>
+      <a href="#home" class="mobile-nav-link current" data-section="home">Home</a>
+      <a href="#about" class="mobile-nav-link" data-section="about">About</a>
+      <a href="#skills" class="mobile-nav-link" data-section="skills">Skills</a>
+      <a href="#problem-solving" class="mobile-nav-link" data-section="problem-solving">Problem Solving</a>
+      <a href="#projects" class="mobile-nav-link" data-section="projects">Projects</a>
+      <a href="#freelance" class="mobile-nav-link" data-section="freelance">Freelance</a>
+      <a href="#contact" class="mobile-nav-link" data-section="contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" aria-label="Introduction">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="hero-eyebrow">
+            <span class="eyebrow-rule" aria-hidden="true"></span>
+            <p class="eyebrow-text">
+              <span class="eyebrow-item">Pendem Shashank</span>
+              <span class="eyebrow-sep" aria-hidden="true">/</span>
+              <span class="eyebrow-highlight">Computer Science (AI &amp; ML) Student</span>
+              <span class="eyebrow-sep" aria-hidden="true">/</span>
+              <span class="eyebrow-item">Software Developer</span>
+            </p>
+          </div>
+
+          <h1 class="hero-title">I design, build,<br>and <em>optimize</em> systems.</h1>
+
+          <div class="hero-actions">
+            <a class="glass-btn magnetic" href="#projects" data-glass-reactive>
+              <span>View Projects</span>
+              <svg class="btn-arrow" viewBox="0 0 18 18" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4.5 4.5L13.5 13.5M13.5 6.5V13.5H6.5"/>
+              </svg>
+            </a>
+            <button class="glass-btn magnetic" type="button" id="resume-trigger" data-glass-reactive>
+              <span>Resume</span>
+              <svg class="btn-arrow" viewBox="0 0 18 18" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 3.5V14.5M4.5 10L9 14.5L13.5 10"/>
+              </svg>
+            </button>
+          </div>
+
+          <div class="hero-socials" aria-label="Social links">
+            <a class="social-link" href="https://github.com/shashankpendem970?tab=repositories" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/>
+              </svg>
+            </a>
+            <a class="social-link" href="https://www.linkedin.com/in/shashankpendem970/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="3.5"/>
+                <path d="M8 10.5V16.5"/>
+                <circle cx="8" cy="7.5" r="0.9" fill="currentColor" stroke="none"/>
+                <path d="M12 16.5V10.5"/>
+                <path d="M12 12.8C12 11.2 13.1 10.3 14.5 10.3C15.9 10.3 16.8 11.2 16.8 12.9V16.5"/>
+              </svg>
+            </a>
+            <a class="social-link social-link-leetcode" href="https://leetcode.com/u/_shashank_970/" target="_blank" rel="noopener noreferrer" aria-label="LeetCode">
+              <svg viewBox="0 0 96 100" width="29" height="29" fill="none" stroke="currentColor" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M56 8L19 46Q8 58 20 70L38 87"/>
+                <path d="M38 87Q50 98 65 83L75 73M46 19Q58 14 73 32M48 55H87"/>
+              </svg>
+            </a>
+            <a class="social-link" href="mailto:shashankpendem@gmail.com" aria-label="Email Pendem Shashank">
+              <svg viewBox="0 0 24 24" width="31" height="30" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2.5" y="4.5" width="19" height="15" rx="3"/>
+                <path d="M3.5 6.5L12 13L20.5 6.5"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-portrait-wrap">
+          <div class="shyra-phoenix-stage" aria-hidden="true">
+            <div class="shyra-phoenix-glow"></div>
+            <img class="shyra-phoenix-emblem" src="assets/shyra-phoenix.webp" alt="" width="717" height="848" decoding="async">
+          </div>
+          <div class="portrait-orb">
+            <div class="portrait-outer-ring" aria-hidden="true"></div>
+            <div class="portrait-clip">
+              <svg class="portrait-svg" viewBox="0 0 742 742" preserveAspectRatio="xMidYMax meet" role="img" aria-label="Portrait of Pendem Shashank">
+                <defs>
+                  <clipPath id="cutout">
+                    <path d="M25 812 Q54 769 89 752 Q161 708 216 693 L291 655 Q305 651 314 630 L331 603 Q337 589 362 589 L364 563 367 524 Q346 527 329 494 Q314 468 320 441 Q325 416 338 419 L322 365 Q317 348 325 318 L328 289 345 285 Q352 263 386 241 L414 220 464 193 Q486 183 508 205 L556 209 597 217 621 239 646 251 660 274 Q685 296 669 315 L681 347 Q692 381 664 386 Q645 395 634 446 Q651 476 635 502 Q625 542 610 539 L591 579 564 616 555 668 573 705 653 748 Q685 768 706 812Z"/>
+                  </clipPath>
+                </defs>
+                <g transform="translate(-122 -70)" clip-path="url(#cutout)">
+                  <image href="shashank.webp" width="893" height="812" preserveAspectRatio="xMidYMid meet"/>
+                </g>
+              </svg>
+            </div>
+            <div class="portrait-glass-ring" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me & Technical Skills Section -->
+    <section class="content-section split-section reveal">
+      <article id="about" class="glass-panel glass-surface" data-glass-reactive>
+        <span class="section-eyebrow">Background &amp; Education</span>
+        <h2 class="section-heading">About Me</h2>
+        <p class="role-summary">Computer Science (AI &amp; ML) Student · Full-Stack Developer · Problem Solver · Builder</p>
+        <p>I’m a third-year B.Tech student at CMR Institute of Technology, Hyderabad, specializing in AI and machine learning. I’m from Warangal, Telangana.</p>
+        <p>I enjoy working on both sides of a web app. For Maa Tarini, that meant thinking through how customers place orders and how the shop keeps track of stock.</p>
+        <div class="education-pill">
+          <span class="edu-label">Education</span>
+          <strong>CMR Institute of Technology, Hyderabad</strong>
+          <span>B.Tech in Computer Science (AI &amp; ML) · Third Year</span>
+        </div>
+      </article>
+
+      <article id="skills" class="glass-panel glass-surface" data-glass-reactive>
+        <span class="section-eyebrow">Capabilities</span>
+        <h2 class="section-heading">Skills</h2>
+
+        <div class="skill-group">
+          <h3>Languages</h3>
+          <ul class="skill-chips">
+            <li>Java</li>
+            <li>TypeScript</li>
+            <li>JavaScript</li>
+            <li>Python</li>
+          </ul>
+        </div>
+
+        <div class="skill-group">
+          <h3>Web development</h3>
+          <ul class="skill-chips">
+            <li>React</li>
+            <li>Node.js</li>
+            <li>Express</li>
+            <li>PostgreSQL</li>
+            <li>Prisma</li>
+            <li>MongoDB</li>
+          </ul>
+        </div>
+
+        <div class="skill-group">
+          <h3>Currently learning</h3>
+          <ul class="skill-chips">
+            <li>AWS cloud fundamentals</li>
+            <li>Docker</li>
+          </ul>
+        </div>
+
+        <div class="skill-group">
+          <h3>Find me online</h3>
+          <div class="profile-links">
+            <a class="glass-btn glass-btn-sm magnetic" href="https://www.linkedin.com/in/shashankpendem970/" target="_blank" rel="noopener noreferrer" data-glass-reactive>LinkedIn ↗</a>
+            <a class="glass-btn glass-btn-sm magnetic" href="https://github.com/shashankpendem970?tab=repositories" target="_blank" rel="noopener noreferrer" data-glass-reactive>GitHub ↗</a>
+            <a class="glass-btn glass-btn-sm magnetic" href="https://leetcode.com/u/_shashank_970/" target="_blank" rel="noopener noreferrer" data-glass-reactive>LeetCode ↗</a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- Problem Solving (LeetCode Dashboard) Section -->
+    <section id="problem-solving" class="content-section reveal" aria-labelledby="problem-solving-heading">
+      <h2 id="problem-solving-heading" class="section-heading lc-section-heading">Problem solving<span class="lc-heading-dot" aria-hidden="true">.</span></h2>
+      <leetcode-dashboard
+        username="_shashank_970"
+        profile-url="https://leetcode.com/u/_shashank_970/"
+        endpoint="/api/leetcode"
+        static-fallback="data/leetcode.json"
+        start-year="2025"
+        cache-ttl-ms="21600000"
+      ></leetcode-dashboard>
+    </section>
+
+    <!-- Selected Projects Section -->
+    <section id="projects" class="section-projects">
+      <h2 class="section-heading">Selected Projects</h2>
+      <div class="projects-grid" id="projects-grid">
+        <button class="project-card glass-surface" type="button" data-project-id="maa-tarini" data-glass-reactive data-tilt aria-label="View details for Maa Tarini">
+          <img class="project-icon" src="assets/icon-books.webp" alt="" width="96" height="96" decoding="async">
+          <div class="project-meta">
+            <h3>Maa Tarini</h3>
+            <span class="project-status status-badge--completed" style="--status-color: #15803D;">
+              <svg class="status-badge-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+              <span class="status-badge-text">Completed</span>
+            </span>
+            <span class="sr-only">A stationery storefront with print ordering and inventory management. Built with React, TypeScript, and PostgreSQL.</span>
+          </div>
+          <span class="card-arrow" aria-hidden="true">
+            <svg viewBox="0 0 18 18" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4.5 13.5L13.5 4.5M6.5 4.5H13.5V11.5"/>
+            </svg>
+          </span>
+        </button>
+
+        <button class="project-card glass-surface" type="button" data-project-id="janasankalp" data-glass-reactive data-tilt aria-label="View details for JanaSankalp">
+          <img class="project-icon" src="assets/icon-buildings.webp" alt="" width="96" height="96" decoding="async">
+          <div class="project-meta">
+            <h3>JanaSankalp</h3>
+            <span class="project-status status-badge--completed" style="--status-color: #15803D;">
+              <svg class="status-badge-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+              <span class="status-badge-text">Completed</span>
+            </span>
+            <span class="sr-only">A civic reporting project that connects residents and NGOs through local issue reports. Built with React, Express, and Cloudinary.</span>
+          </div>
+          <span class="card-arrow" aria-hidden="true">
+            <svg viewBox="0 0 18 18" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4.5 13.5L13.5 4.5M6.5 4.5H13.5V11.5"/>
+            </svg>
+          </span>
+        </button>
+
+        <article class="project-card project-card--static glass-surface" data-project-id="untitled" data-glass-reactive data-tilt aria-label="Untitled — In Progress">
+          <img class="project-icon" src="assets/icon-rocket.webp" alt="" width="96" height="96" decoding="async">
+          <div class="project-meta">
+            <h3>Untitled</h3>
+            <span class="project-status status-badge--in-progress" style="--status-color: #B45309;">
+              <svg class="status-badge-icon status-badge-icon--spin" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-6.219-8.56"/></svg>
+              <span class="status-badge-text">In Progress</span>
+            </span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- My Process Section -->
+    <section id="process" class="content-section reveal">
+      <div class="section-header">
+        <span class="section-eyebrow">Workflow</span>
+        <h2 class="section-heading">My Process</h2>
+      </div>
+      <div class="process-grid">
+        <article class="process-card glass-surface" data-glass-reactive>
+          <span class="step-badge">01</span>
+          <h3>Design</h3>
+          <p>Architecture and user experience.</p>
+        </article>
+        <article class="process-card glass-surface" data-glass-reactive>
+          <span class="step-badge">02</span>
+          <h3>Build</h3>
+          <p>Frontend, backend, and databases.</p>
+        </article>
+        <article class="process-card glass-surface" data-glass-reactive>
+          <span class="step-badge">03</span>
+          <h3>Optimize</h3>
+          <p>Performance, efficiency, and scalability.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Freelance / Project Enquiry Section -->
+    <section id="freelance" class="content-section reveal">
+      <div class="freelance-grid">
+        <div class="freelance-intro">
+          <div class="mono-eyebrow">Project enquiry · <span id="chosen">Website development</span></div>
+          <h2 class="section-heading">Tell me about what you want to build.</h2>
+          <p class="freelance-copy">Who will use it? What should they be able to do? Share your goals, timeline and budget so we can decide what to build first.</p>
+
+          <div class="direct-card glass-surface" data-glass-reactive>
+            <div class="mono-eyebrow">Direct contact</div>
+            <a class="direct-link" href="mailto:shashankpendem@gmail.com">shashankpendem@gmail.com</a>
+            <a class="direct-link direct-phone" href="tel:+919014482751">+91 90144 82751</a>
+            <button class="glass-btn glass-btn-sm magnetic" type="button" data-copy data-glass-reactive>Copy email</button>
+          </div>
+        </div>
+
+        <form id="brief" class="enquiry-form glass-surface" data-glass-reactive>
+          <label class="field">
+            <span>Client name</span>
+            <input name="client" placeholder="Your full name" autocomplete="name" maxlength="90" required pattern=".*\S.*">
+          </label>
+          <label class="field">
+            <span>Email address</span>
+            <input type="email" name="email" autocomplete="email" placeholder="client@company.com" maxlength="180" required>
+          </label>
+          <label class="field">
+            <span>Project type</span>
+            <select name="kind">
+              <option>Website development</option>
+              <option>Full-stack application</option>
+              <option>Online store</option>
+              <option>Backend and APIs</option>
+              <option>AI integration</option>
+              <option>Other</option>
+            </select>
+          </label>
+          <label class="field">
+            <span>Budget range</span>
+            <select name="budget">
+              <option>Open to discussion</option>
+              <option>Under ₹10,000</option>
+              <option>₹10,000 – ₹25,000</option>
+              <option>₹25,000 – ₹50,000</option>
+              <option>Above ₹50,000</option>
+            </select>
+          </label>
+          <label class="field field-wide">
+            <span>Project description</span>
+            <textarea name="details" required maxlength="1200" placeholder="Describe your idea, key features and preferred launch date."></textarea>
+          </label>
+          <div class="field-wide form-footer">
+            <div class="form-actions">
+              <button class="navy-btn magnetic" type="submit">Open email draft</button>
+              <button class="glass-btn glass-btn-sm magnetic" type="submit" value="copy" data-glass-reactive>Copy enquiry</button>
+            </div>
+            <p id="notice" role="status">Review and send the enquiry in your email app.</p>
+            <textarea aria-label="Enquiry to copy" readonly hidden id="manual"></textarea>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- Contact CTA Section -->
+    <section id="contact" class="content-section reveal">
+      <div class="contact-card glass-surface" data-glass-reactive>
+        <span class="section-eyebrow">Get in touch</span>
+        <h2 class="contact-heading">Let’s turn your idea into reality.</h2>
+        <p class="contact-copy">Have a question about a project or an internship opportunity? Get in touch by email.</p>
+        <div class="contact-actions">
+          <a class="navy-btn magnetic" href="mailto:shashankpendem@gmail.com">
+            <span>Start a conversation</span>
+            <svg class="arrow-icon" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4.5 11.5L11.5 4.5M5.5 4.5H11.5V10.5"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer reveal">
+    <div class="footer-shell glass-surface" data-glass-reactive>
+      <div class="footer-top">
+        <div>
+          <strong class="footer-name">Pendem Shashank</strong>
+          <p class="footer-location">Hyderabad, India · <time id="clock"></time> IST</p>
+        </div>
+        <a class="glass-btn glass-btn-sm magnetic" href="#home" data-glass-reactive>Back to top ↑</a>
+      </div>
+      <div class="footer-bottom">
+        <span>© Pendem Shashank</span>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#problem-solving">Problem Solving</a>
+          <a href="#projects">Projects</a>
+          <a href="#freelance">Freelance</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Details Liquid Glass Dialog -->
+  <dialog id="project-modal" class="glass-modal" aria-labelledby="modal-title">
+    <div class="modal-inner glass-surface">
+      <div class="modal-head">
+        <div class="modal-title-group">
+          <img id="modal-icon" class="modal-project-icon" src="assets/icon-books.webp" alt="" width="64" height="64">
+          <div>
+            <h2 id="modal-title"></h2>
+            <p id="modal-summary" class="modal-summary"></p>
+          </div>
+        </div>
+        <button class="modal-close glass-btn" type="button" aria-label="Close project details" data-close-modal>×</button>
+      </div>
+      <div id="modal-tags" class="modal-tags"></div>
+      <p id="modal-body" class="modal-body"></p>
+      <div class="modal-actions">
+        <a id="modal-live" class="navy-btn magnetic" href="https://maa-tarini-stationery.pages.dev/" target="_blank" rel="noopener noreferrer">
+          <span>Visit storefront</span>
+          <svg class="arrow-icon" viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4.5 11.5L11.5 4.5M5.5 4.5H11.5V10.5"/>
+          </svg>
+        </a>
+        <a class="glass-btn glass-btn-sm magnetic" href="https://github.com/shashankpendem970?tab=repositories" target="_blank" rel="noopener noreferrer" data-glass-reactive>View GitHub ↗</a>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Resume Summary & Print/Save PDF Dialog (Strictly verified portfolio content) -->
+  <dialog id="resume-modal" class="glass-modal" aria-labelledby="resume-title">
+    <div class="modal-inner glass-surface resume-sheet">
+      <div class="modal-head">
+        <div>
+          <span class="section-eyebrow">Curriculum Vitae</span>
+          <h2 id="resume-title">Pendem Shashank</h2>
+          <p class="modal-summary">Software Developer · Computer Science (AI &amp; ML) Student</p>
+        </div>
+        <button class="modal-close glass-btn" type="button" aria-label="Close resume preview" data-close-modal>×</button>
+      </div>
+
+      <div class="resume-grid">
+        <div class="resume-block">
+          <h3>Education</h3>
+          <p><strong>CMR Institute of Technology, Hyderabad</strong><br>B.Tech in Computer Science (AI &amp; ML) · Third Year · From Warangal, Telangana</p>
+        </div>
+        <div class="resume-block">
+          <h3>Contact</h3>
+          <p>shashankpendem@gmail.com · +91 90144 82751<br>LinkedIn · GitHub · LeetCode</p>
+        </div>
+        <div class="resume-block resume-wide">
+          <h3>Technical Skills</h3>
+          <p><strong>Languages:</strong> Java, TypeScript, JavaScript, Python<br>
+          <strong>Web development:</strong> React, Node.js, Express, PostgreSQL, Prisma, MongoDB<br>
+          <strong>Currently learning:</strong> AWS cloud fundamentals, Docker</p>
+        </div>
+        <div class="resume-block resume-wide">
+          <h3>Selected Projects</h3>
+          <ul class="resume-list">
+            <li><strong>Maa Tarini</strong> (React · TypeScript · PostgreSQL) — Stationery storefront with print ordering, binding requests, and inventory management backed by Node.js, Express, and Prisma.</li>
+            <li><strong>TrustBridge</strong> (Solidity · Node.js · Prisma) — Cross-organization identity and access management blockchain prototype with React dashboard, PostgreSQL, and Hardhat-tested Solidity contracts.</li>
+            <li><strong>JanaSankalp</strong> (React · Express · Cloudinary) — Civic reporting platform connecting residents and NGOs via photo/location issue reports, unique tracking IDs, and authority escalation.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="modal-actions">
+        <button class="navy-btn magnetic" type="button" id="resume-print-btn">
+          <span>Download / Print PDF</span>
+          <svg class="arrow-icon" viewBox="0 0 18 18" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M9 3.5V14.5M4.5 10L9 14.5L13.5 10"/>
+          </svg>
+        </button>
+        <a class="glass-btn glass-btn-sm magnetic" href="mailto:shashankpendem@gmail.com?subject=Resume%20Request" data-glass-reactive>Request full PDF via email ↗</a>
+      </div>
+    </div>
+  </dialog>
+
+  <script type="module" src="components/theme-switcher.js"></script>
+  <script type="module" src="components/selected-projects.js"></script>
+  <script type="module" src="components/leetcode-dashboard.js"></script>
+  <script src="liquid.js" defer></script>
+</body>
+</html>
